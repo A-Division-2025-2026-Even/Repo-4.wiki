@@ -1,4 +1,4 @@
-# ## 4.1Establishing functions
+# 4.1Establishing functions
 
 
 | Team 5 | Functions from User Perspective | Functions from Designer Perspective |
@@ -38,7 +38,7 @@
 | 6 | Supporting structure | Plastic chassis | Acrylic frame | Aluminium frame | 3D-printed body |
 | 7 | Suspension | Spring suspension | Coil suspension | Independent suspension | Shock absorber suspension |
 
-## ###4.4 Generated concepts
+### 4.4 Generated concepts
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |-------------|--------------|-----------|-----------|-----------|-----------|
 | 1 | Wireless communication | RF communication | Bluetooth | Wi-Fi | Infrared communication |
