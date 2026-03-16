@@ -197,44 +197,157 @@ Need statement
 
 </tbody>
 </table>
+
+
+3.2 Basic Survey and Requirements
+
+     From the survey, the RC toy should be safe, lightweight, affordable, durable and easy to control using a remote system.
+
+
+3.3 Identifying client's objectives
+
+<table style="border-collapse:collapse; width:60%; font-family:Arial; font-size:14px;">
+<thead>
+<tr style="background-color:#cfcfcf;">
+<th style="border:1px solid black; padding:8px;">Sl no.</th>
+<th style="border:1px solid black; padding:8px;">Objectives</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">1</td>
+<td style="border:1px solid black; padding:8px;">Lightweight toy</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">2</td>
+<td style="border:1px solid black; padding:8px;">Economical</td>
+</tr>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">3</td>
+<td style="border:1px solid black; padding:8px;">Attractive design</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">4</td>
+<td style="border:1px solid black; padding:8px;">Durable structure</td>
+</tr>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">5</td>
+<td style="border:1px solid black; padding:8px;">Portable</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">6</td>
+<td style="border:1px solid black; padding:8px;">Easy to control</td>
+</tr>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">7</td>
+<td style="border:1px solid black; padding:8px;">Safe for children</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">8</td>
+<td style="border:1px solid black; padding:8px;">Rechargeable battery powered</td>
+</tr>
+
+</tbody>
+
+
 Problem Definition Version 1.1
+
 Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy that is safe, economical and easy to operate.
 
+
 3.4 Identifying Constraints
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Sl no. | Constraints
--- | --
-1 | Budget below ₹3000
-2 | Maximum weight of 2 kg
-3 | Limited speed for safety
-4 | Completion time within 6 weeks
-5 | Remote control range around 25–30 meters
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+<h3>3.4 Identifying Constraints</h3>
 
-Problem Definition Version 1.2
+<table style="border-collapse: collapse; width: 60%; font-family: Arial;">
+<thead>
+<tr style="background-color:#d9d9d9;">
+<th style="border:1px solid black; padding:8px;">Sl no.</th>
+<th style="border:1px solid black; padding:8px;">Constraints</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">1</td>
+<td style="border:1px solid black; padding:8px;">Budget below ₹3000</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">2</td>
+<td style="border:1px solid black; padding:8px;">Maximum weight of 2 kg</td>
+</tr>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">3</td>
+<td style="border:1px solid black; padding:8px;">Limited speed for safety</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">4</td>
+<td style="border:1px solid black; padding:8px;">Completion time within 6 weeks</td>
+</tr>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">5</td>
+<td style="border:1px solid black; padding:8px;">Remote control range around 25–30 meters</td>
+</tr>
+
+</tbody>
+</table>
+</table>
+
+Problem Definition version 1.2
+
 Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy under a budget of ₹3000, with a maximum weight of 2 kg and a remote control range of about 25–30 meters, that can be completed within 6 weeks.
 
 3.5 Establishing the Functions
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Sl no. | Functions
--- | --
-1 | Uses rechargeable battery as power source
-2 | Receives commands through a remote control
-3 | Drives motors to move forward, backward, left and right
-4 | Operates wheels for movement on different surfaces
-5 | Includes lights or design features for attraction
+<h3>3.4 Identifying Constraints</h3>
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+<table style="border-collapse:collapse; width:60%; font-family:Arial;">
+<tr style="background-color:#d9d9d9;">
+<th style="border:1px solid black; padding:8px;">Sl no.</th>
+<th style="border:1px solid black; padding:8px;">Constraints</th>
+</tr>
 
-Problem Definition Version 1.3
-Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy under a budget of ₹3000, with a maximum weight of 2 kg, that uses a rechargeable battery power source, can be controlled remotely up to 25–30 meters, and can move in different directions on different surfaces, while being safe and easy for children to operate.
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">1</td>
+<td style="border:1px solid black; padding:8px;">Budget below ₹3000</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">2</td>
+<td style="border:1px solid black; padding:8px;">Maximum weight of 2 kg</td>
+</tr>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">3</td>
+<td style="border:1px solid black; padding:8px;">Limited speed for safety</td>
+</tr>
+
+<tr style="background-color:#f2f2f2;">
+<td style="border:1px solid black; padding:8px;">4</td>
+<td style="border:1px solid black; padding:8px;">Completion time within 6 weeks</td>
+</tr>
+
+<tr style="background-color:white;">
+<td style="border:1px solid black; padding:8px;">5</td>
+<td style="border:1px solid black; padding:8px;">Remote control range around 25–30 meters</td>
+</tr>
+
+</table>
+
+Problem Definition version 1.3
+
+Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy under a budget of ₹3000, with maximum weight of 2 kg, that uses a rechargeable battery power source, can be controlled remotely up to 25–30 meters, and can move in different directions on various surfaces, while being safe and easy for children to operate.
