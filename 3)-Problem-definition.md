@@ -203,7 +203,6 @@ Need statement
 
      From the survey, the RC toy should be safe, lightweight, affordable, durable and easy to control using a remote system.
 
-
 3.3 Identifying client's objectives
 
 <table style="border-collapse:collapse; width:60%; font-family:Arial; font-size:14px;">
@@ -257,20 +256,18 @@ Need statement
 </tr>
 
 </tbody>
+</table>
 
 
-Problem Definition Version 1.1
+Problem definition version 1.1
 
-Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy that is safe, economical and easy to operate.
-
-
-3.4 Identifying Constraints
+Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy that is safe, economical and easy for children to operate.
 
 <h3>3.4 Identifying Constraints</h3>
 
-<table style="border-collapse: collapse; width: 60%; font-family: Arial;">
+<table style="border-collapse:collapse; width:60%; font-family:Arial; font-size:14px;">
 <thead>
-<tr style="background-color:#d9d9d9;">
+<tr style="background-color:#cfcfcf;">
 <th style="border:1px solid black; padding:8px;">Sl no.</th>
 <th style="border:1px solid black; padding:8px;">Constraints</th>
 </tr>
@@ -304,7 +301,6 @@ Design a lightweight, durable, portable and aesthetically attractive remote-cont
 </tr>
 
 </tbody>
-</table>
 </table>
 
 Problem Definition version 1.2
