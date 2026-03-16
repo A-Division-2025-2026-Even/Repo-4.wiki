@@ -48,3 +48,5 @@
 | 5 | Supporting structure | Plastic chassis | Aluminium frame | 3D Printed body | Metal chassis frame |
 | 6 | User interface | Joystick remote | Smartphone app | Gamepad controller | Push-button remote |
 | 7 | Suspension | Spring suspension | Coil suspension | Coil suspension | Shock absorber suspension |
+
+![WhatsApp Image 2026-03-16 at 11 51 08 PM](https://github.com/user-attachments/assets/bf0ed1ef-ec3e-42ff-864c-15f2646b0455)
