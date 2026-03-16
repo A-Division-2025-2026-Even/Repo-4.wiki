@@ -27,7 +27,7 @@
 
 <img width="1285" height="706" alt="Screenshot 2026-03-14 233253" src="https://github.com/user-attachments/assets/db1d5518-71fe-4325-ab7d-2857d7f35555" />
 
-**### morphological chart**
+###4.3 morphological chart
 | Serial No | Subfunction | Means 1 | Means 2 | Means 3 | Means 4 |
 |-----------|-------------|---------|---------|---------|---------|
 | 1 | Wireless communication | RF communication | Bluetooth communication | Wi-Fi communication | Infrared communication |
@@ -38,7 +38,7 @@
 | 6 | Supporting structure | Plastic chassis | Acrylic frame | Aluminium frame | 3D-printed body |
 | 7 | Suspension | Spring suspension | Coil suspension | Independent suspension | Shock absorber suspension |
 
-### 4.3 Generated concepts
+###4.4 Generated concepts
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |-------------|--------------|-----------|-----------|-----------|-----------|
 | 1 | Wireless communication | RF communication | Bluetooth | Wi-Fi | Infrared communication |
@@ -48,6 +48,8 @@
 | 5 | Supporting structure | Plastic chassis | Aluminium frame | 3D Printed body | Metal chassis frame |
 | 6 | User interface | Joystick remote | Smartphone app | Gamepad controller | Push-button remote |
 | 7 | Suspension | Spring suspension | Coil suspension | Coil suspension | Shock absorber suspension |
+
+###4.4 digramatic representation of all four concepts
 
 ![WhatsApp Image 2026-03-16 at 11 51 08 PM](https://github.com/user-attachments/assets/bf0ed1ef-ec3e-42ff-864c-15f2646b0455)
 ![WhatsApp Image 2026-03-16 at 11 51 07 PM](https://github.com/user-attachments/assets/c52c914e-0d3d-4967-8574-d51a207dd9ab)
