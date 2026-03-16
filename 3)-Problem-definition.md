@@ -311,7 +311,7 @@ Problem Definition version 1.2
 
 Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy under a budget of ₹3000, with a maximum weight of 2 kg and a remote control range of about 25–30 meters, that can be completed within 6 weeks.
 
-3.5 Establishing the Functions
+
 
 <h3>3.5 Establishing the Functions</h3>
 
