@@ -313,37 +313,37 @@ Design a lightweight, durable, portable and aesthetically attractive remote-cont
 
 3.5 Establishing the Functions
 
-<h3>3.4 Identifying Constraints</h3>
+<h3>3.5 Establishing the Functions</h3>
 
-<table style="border-collapse:collapse; width:60%; font-family:Arial;">
-<tr style="background-color:#d9d9d9;">
-<th style="border:1px solid black; padding:8px;">Sl no.</th>
-<th style="border:1px solid black; padding:8px;">Constraints</th>
+<table border="1">
+<tr>
+<th>Sl no.</th>
+<th>Functions</th>
 </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">1</td>
-<td style="border:1px solid black; padding:8px;">Budget below ₹3000</td>
+<tr>
+<td>1</td>
+<td>Uses rechargeable battery</td>
 </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">2</td>
-<td style="border:1px solid black; padding:8px;">Maximum weight of 2 kg</td>
+<tr>
+<td>2</td>
+<td>Receives remote commands</td>
 </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">3</td>
-<td style="border:1px solid black; padding:8px;">Limited speed for safety</td>
+<tr>
+<td>3</td>
+<td>Moves in all directions</td>
 </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">4</td>
-<td style="border:1px solid black; padding:8px;">Completion time within 6 weeks</td>
+<tr>
+<td>4</td>
+<td>Runs on different surfaces</td>
 </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">5</td>
-<td style="border:1px solid black; padding:8px;">Remote control range around 25–30 meters</td>
+<tr>
+<td>5</td>
+<td>Provides lighting effects</td>
 </tr>
 
 </table>
