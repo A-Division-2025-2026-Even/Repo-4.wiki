@@ -22,3 +22,29 @@
 |17 |  | Control of direction |
 |18 |  | Assurance of user safety |
 |19 |  | Electrical wiring and safety system |
+
+## function tree
+
+<img width="1285" height="706" alt="Screenshot 2026-03-14 233253" src="https://github.com/user-attachments/assets/db1d5518-71fe-4325-ab7d-2857d7f35555" />
+
+**### morphological chart**
+| Serial No | Subfunction | Means 1 | Means 2 | Means 3 | Means 4 |
+|-----------|-------------|---------|---------|---------|---------|
+| 1 | Wireless communication | RF communication | Bluetooth communication | Wi-Fi communication | Infrared communication |
+| 2 | Motion generation | DC motor | Servo motor | Stepper motor | Brushless motor |
+| 3 | Energy storage | Lithium-ion battery | Lithium-polymer battery | Nickel-metal hydride battery | AA rechargeable cells |
+| 4 | User interface | Joystick remote | Push-button controller | Smartphone app | Gamepad controller |
+| 5 | Direction control | Differential wheel drive | Steering linkage mechanism | Tracked wheel system | Four-wheel steering |
+| 6 | Supporting structure | Plastic chassis | Acrylic frame | Aluminium frame | 3D-printed body |
+| 7 | Suspension | Spring suspension | Coil suspension | Independent suspension | Shock absorber suspension |
+
+**### Generated concepts**
+| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|-------------|--------------|-----------|-----------|-----------|-----------|
+| 1 | Wireless communication | RF communication | Bluetooth | Wi-Fi | Infrared communication |
+| 2 | Motion generation | DC motor | Servo motor | Brushless motor | Stepper motor |
+| 3 | Energy storage | Lithium ion battery | Lithium polymer battery | Li-ion battery | AA rechargeable cells |
+| 4 | Direction control | Differential drive | Steering linkage | Four-Wheel Steering | — |
+| 5 | Supporting structure | Plastic chassis | Aluminium frame | 3D Printed body | Metal chassis frame |
+| 6 | User interface | Joystick remote | Smartphone app | Gamepad controller | Push-button remote |
+| 7 | Suspension | Spring suspension | Coil suspension | Coil suspension | Shock absorber suspension |
