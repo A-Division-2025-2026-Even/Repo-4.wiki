@@ -1,3 +1,6 @@
+#**# Establishing functions**
+
+
 | Team 5 | Functions from User Perspective | Functions from Designer Perspective |
 |-------|---------------------------------|------------------------------------|
 | 1 | The toy should move forward smoothly. | Wireless signal transmitting system |
