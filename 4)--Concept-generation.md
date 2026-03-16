@@ -1,4 +1,4 @@
-#**# Establishing functions**
+## 4.1Establishing functions
 
 
 | Team 5 | Functions from User Perspective | Functions from Designer Perspective |
@@ -23,7 +23,7 @@
 |18 |  | Assurance of user safety |
 |19 |  | Electrical wiring and safety system |
 
-## function tree
+## 4.2 function tree
 
 <img width="1285" height="706" alt="Screenshot 2026-03-14 233253" src="https://github.com/user-attachments/assets/db1d5518-71fe-4325-ab7d-2857d7f35555" />
 
@@ -38,7 +38,7 @@
 | 6 | Supporting structure | Plastic chassis | Acrylic frame | Aluminium frame | 3D-printed body |
 | 7 | Suspension | Spring suspension | Coil suspension | Independent suspension | Shock absorber suspension |
 
-**### Generated concepts**
+### 4.3 Generated concepts
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |-------------|--------------|-----------|-----------|-----------|-----------|
 | 1 | Wireless communication | RF communication | Bluetooth | Wi-Fi | Infrared communication |
