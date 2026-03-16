@@ -93,5 +93,3 @@ Sl no. | Functions
 
 Problem Definition Version 1.3
 Design a lightweight, durable, portable and aesthetically attractive remote-controlled mechanised toy under a budget of ₹3000, with a maximum weight of 2 kg, that uses a rechargeable battery power source, can be controlled remotely up to 25–30 meters, and can move in different directions on different surfaces, while being safe and easy for children to operate.
-sklel|efrrege|rtgrgttrh|
-rfergf|gfrrg|grtgrt|
