@@ -85,4 +85,40 @@ INTERACTION BETWEEN SUBSYSTEMS
 | **Data**       | ✓                      |                        | ✓                    | ✓                      |                        |                 |
 | **Material**   | ✓                      | ✓                      |                      |                        |                        |                 |
 
+4)
+## User Interface Unit – Interaction Details
+
+|                | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | Direction Control Unit | Structure Support Unit | Suspension Unit |
+|----------------|------------------------|------------------------|---------------------|------------------------|------------------------|-----------------|
+| **Spatial**    |                        |                        |                     | ✓                      | ✓                      |                 |
+| **Data**       | ✓                      | ✓                      | ✓                   | ✓                      |                        |                 |
+| **Material**   |                        |                        |                     |                        |                        |                 |
+
+5)
+## Direction Control Unit – Interaction Details
+
+|                | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Structure Support Unit | Suspension Unit |
+|----------------|------------------------|------------------------|---------------------|----------------------|------------------------|-----------------|
+| **Spatial**    |                        | ✓                      |                     | ✓                    | ✓                      | ✓               |
+| **Data**       | ✓                      | ✓                      | ✓                   | ✓                    |                        |                 |
+| **Material**   |                        |                        |                     |                      | ✓                      | ✓               |
+
+6)
+## Structure Support Unit – Interaction Details
+
+|                | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Suspension Unit |
+|----------------|------------------------|------------------------|---------------------|----------------------|------------------------|-----------------|
+| **Spatial**    | ✓                      | ✓                      | ✓                   | ✓                    | ✓                      | ✓               |
+| **Data**       |                        |                        |                     |                      |                        |                 |
+| **Material**   | ✓                      | ✓                      | ✓                   |                      | ✓                      | ✓               |
+
+7)
+## Suspension Unit – Interaction Details
+
+|                | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit |
+|----------------|------------------------|------------------------|---------------------|----------------------|------------------------|------------------------|
+| **Spatial**    | ✓                      | ✓                      | ✓                   |                      | ✓                      | ✓                      |
+| **Data**       |                        |                        |                     |                      |                        |                        |
+| **Material**   |                        | ✓                      |                     |                      | ✓                      | ✓                      |
+
 
