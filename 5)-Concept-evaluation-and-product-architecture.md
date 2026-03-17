@@ -40,3 +40,49 @@ JUSTIFICATIONS FOR SCORE GIVEN
 
 SELECTED DESIGN
 ![github 1](https://github.com/user-attachments/assets/0e9fca58-2dcf-4909-8e2e-220a9f453b48)
+
+PRODUCT ARCHITECTURE
+
+FUNCTION CLUSTERING
+![FC](https://github.com/user-attachments/assets/a34cc788-26bd-44d5-bbc3-f76d0e0b4878)
+
+SUBSYSTEM LIST
+## Activity 2.2 : Subsystem List
+
+| SL. No. | Subsystem                    |
+|---------|------------------------------|
+| 1       | Wire Communication Unit      |
+| 2       | Motion Generation Unit       |
+| 3       | Energy Storage Unit          |
+| 4       | User Interface Unit          |
+| 5       | Direction Control Unit       |
+| 6       | Structure Support Unit       |
+| 7       | Suspension Unit              |
+
+INTERACTION BETWEEN SUBSYSTEMS
+1)
+| Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Suspension Unit |
+|-------------------------|-----------------------|--------------------|--------------------|-----------------------|-----------------------|----------------|
+| Spatial |  |  |  |  | ✓ | ✓ |
+| Data | ✓ | ✓ | ✓ | ✓ |  |  |
+| Material |  | ✓ |  |  |  |  |
+
+2)
+## Motion Generation Unit – Interaction Details
+
+|                | Wire Communication Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Suspension Unit |
+|----------------|------------------------|---------------------|----------------------|------------------------|------------------------|-----------------|
+| **Spatial**    |                        |                     |                      | ✓                      | ✓                      | ✓               |
+| **Data**       | ✓                      |                     | ✓                    | ✓                      |                        |                 |
+| **Material**   |                        | ✓                   |                      |                        | ✓                      | ✓               |
+
+3)
+## Energy Storage Unit – Interaction Details
+
+|                | Wire Communication Unit | Motion Generation Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Suspension Unit |
+|----------------|------------------------|------------------------|----------------------|------------------------|------------------------|-----------------|
+| **Spatial**    |                        |                        |                      |                        | ✓                      | ✓               |
+| **Data**       | ✓                      |                        | ✓                    | ✓                      |                        |                 |
+| **Material**   | ✓                      | ✓                      |                      |                        |                        |                 |
+
+
