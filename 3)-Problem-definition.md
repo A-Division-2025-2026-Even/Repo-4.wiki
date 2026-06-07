@@ -204,7 +204,7 @@ From the survey, the RC toy vehicle should be safe, portable, lightweight, affor
 
 3.3 Identifying client's objectives
 
-<table border="1" cellspacing="0" cellpadding="8" style="border-collapse:collapse; width:50%; text-align:left;">
+`<table border="1" cellspacing="0" cellpadding="8" style="border-collapse:collapse; width:50%; text-align:left;">
     <tr>
         <th>Sl no.</th>
         <th>Objectives</th>
@@ -260,6 +260,7 @@ From the survey, the RC toy vehicle should be safe, portable, lightweight, affor
         <td>Innovative scissor door mechanism</td>
     </tr>
 </table>
+`
 
 Problem definition version 1.1
 
