@@ -1,202 +1,100 @@
-`Need statement:
+# Need Statement
 
-Radio controlled mechanised toys
+## Radio Controlled Mechanised Toys
 
-A toy making company in Mumbai needs an attractive remote-controlled toy prototype to expand its business. This project proposes a modular, visually appealing RC toy platform with vibrant design, durable body, and intuitive controls. The prototype integrates rechargeable power, safe electronics, and customizable themes to suit different age groups. It emphasizes affordability, reliability, and ease of mass production, enabling faster market entry, improved customer engagement,and scalable product diversification for competitive growth, supporting brand visibility and long-term innovation potential globally.
-        
-3.1 Questions and answers
-`<table border="1" cellpadding="10" cellspacing="0" style="border-collapse:collapse; width:100%; text-align:center;">
-    <tr style="background-color:#f2f2f2;">
-        <th>Sl no.</th>
-        <th>Question</th>
-        <th>Answer</th>
-        <th>Objective</th>
-        <th>Function</th>
-        <th>Constraint</th>
-    </tr>
+A toy-making company in Mumbai needs an attractive remote-controlled toy prototype to expand its business. This project proposes a modular, visually appealing RC toy platform with vibrant design, durable body, and intuitive controls. The prototype integrates rechargeable power, safe electronics, and customizable themes to suit different age groups. It emphasizes affordability, reliability, and ease of mass production, enabling faster market entry, improved customer engagement, and scalable product diversification for competitive growth, supporting brand visibility and long-term innovation potential globally.
 
-    <tr><td>1</td><td>What is the price of the toy?</td><td>Below ₹3000</td><td></td><td></td><td>✅</td></tr>
-    <tr><td>2</td><td>What is the age group?</td><td>10–15 years</td><td></td><td></td><td>✅</td></tr>
-    <tr><td>3</td><td>What is the power source?</td><td>5V and 12V DC adapters</td><td></td><td>✅</td><td></td></tr>
-    <tr><td>4</td><td>Is it easy to handle?</td><td>Yes, it is portable and lightweight</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>5</td><td>What is the primary function?</td><td>Movement in all directions</td><td></td><td>✅</td><td></td></tr>
-    <tr><td>6</td><td>What is the secondary function?</td><td>Scissor door opening and attractive design</td><td></td><td>✅</td><td></td></tr>
-    <tr><td>7</td><td>What is the remote range?</td><td>Around 25–30 meters</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>8</td><td>Can it run on rough surfaces?</td><td>Yes, suitable for indoor and outdoor use</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>9</td><td>What is the maximum speed?</td><td>Moderate and safe speed</td><td></td><td></td><td>✅</td></tr>
-    <tr><td>10</td><td>What is the weight of the toy?</td><td>Maximum 2 kg</td><td></td><td></td><td>✅</td></tr>
-    <tr><td>11</td><td>Is the wiring safe?</td><td>Yes, all wiring is covered inside</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>12</td><td>How long does it run?</td><td>Continuous operation while power is supplied</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>13</td><td>Is it durable?</td><td>Yes, strong Acrylic body</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>14</td><td>Is it user friendly?</td><td>Yes, simple remote control</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>15</td><td>Can it move on small inclines?</td><td>Yes, with high-torque DC motors</td><td></td><td>✅</td><td></td></tr>
-    <tr><td>16</td><td>Is it repairable?</td><td>Yes, parts can be replaced easily</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>17</td><td>Does it overheat?</td><td>No, proper motor selection prevents overheating</td><td></td><td></td><td>✅</td></tr>
-    <tr><td>18</td><td>Is it eco-friendly?</td><td>Yes, uses energy-efficient electronic components</td><td>✅</td><td></td><td></td></tr>
-    <tr><td>19</td><td>What is the completion time?</td><td>Within 6 weeks</td><td></td><td></td><td>✅</td></tr>
-    <tr><td>20</td><td>Is it innovative?</td><td>Yes, includes scissor doors and improved design</td><td>✅</td><td></td><td></td></tr>
-</table>`
+---
 
+# 3.1 Questions and Answers
 
+| Sl No. | Question | Answer | Objective | Function | Constraint |
+|---------|----------|---------|-----------|----------|------------|
+| 1 | What is the price of the toy? | Below ₹3000 |  |  | ✅ |
+| 2 | What is the age group? | 10–15 years |  |  | ✅ |
+| 3 | What is the power source? | 5V and 12V DC adapters |  | ✅ |  |
+| 4 | Is it easy to handle? | Yes, it is portable and lightweight | ✅ |  |  |
+| 5 | What is the primary function? | Movement in all directions |  | ✅ |  |
+| 6 | What is the secondary function? | Scissor door opening and attractive design |  | ✅ |  |
+| 7 | What is the remote range? | Around 25–30 meters | ✅ |  |  |
+| 8 | Can it run on rough surfaces? | Yes, suitable for indoor and outdoor use | ✅ |  |  |
+| 9 | What is the maximum speed? | Moderate and safe speed |  |  | ✅ |
+| 10 | What is the weight of the toy? | Maximum 2 kg |  |  | ✅ |
+| 11 | Is the wiring safe? | Yes, all wiring is covered inside | ✅ |  |  |
+| 12 | How long does it run? | Continuous operation while power is supplied | ✅ |  |  |
+| 13 | Is it durable? | Yes, strong Acrylic body | ✅ |  |  |
+| 14 | Is it user friendly? | Yes, simple remote control | ✅ |  |  |
+| 15 | Can it move on small inclines? | Yes, with high-torque DC motors |  | ✅ |  |
+| 16 | Is it repairable? | Yes, parts can be replaced easily | ✅ |  |  |
+| 17 | Does it overheat? | No, proper motor selection prevents overheating |  |  | ✅ |
+| 18 | Is it eco-friendly? | Yes, uses energy-efficient electronic components | ✅ |  |  |
+| 19 | What is the completion time? | Within 6 weeks |  |  | ✅ |
+| 20 | Is it innovative? | Yes, includes scissor doors and improved design | ✅ |  |  |
 
-3.2 Basic Survey and Requirements
+---
 
-From the survey, the RC toy vehicle should be safe, portable, lightweight, affordable, durable, easy to control using a remote system, capable of moving in all directions, and equipped with a scissor door opening mechanism for improved functionality and attractive appearance.**
+# 3.2 Basic Survey and Requirements
 
+From the survey, the RC toy vehicle should be safe, portable, lightweight, affordable, durable, easy to control using a remote system, capable of moving in all directions, and equipped with a scissor door opening mechanism for improved functionality and attractive appearance.
 
-3.3 Identifying client's objectives
-`<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:50%;">
-    <tr>
-        <th>Sl no.</th>
-        <th>Objectives</th>
-    </tr>
+---
 
-    <tr>
-        <td>1</td>
-        <td>Portable and lightweight design</td>
-    </tr>
+# 3.3 Identifying Client's Objectives
 
-    <tr>
-        <td>2</td>
-        <td>Remote control range of 25–30 meters</td>
-    </tr>
+| Sl No. | Objectives |
+|---------|------------|
+| 1 | Portable and lightweight design |
+| 2 | Remote control range of 25–30 meters |
+| 3 | Suitable for indoor and outdoor use |
+| 4 | Safe wiring and child safety |
+| 5 | Continuous operation while power is supplied |
+| 6 | Durable acrylic body structure |
+| 7 | Easy to use remote control |
+| 8 | Repairable and easy maintenance |
+| 9 | Eco-friendly and energy-efficient design |
+| 10 | Innovative scissor door mechanism |
 
-    <tr>
-        <td>3</td>
-        <td>Suitable for indoor and outdoor use</td>
-    </tr>
+---
 
-    <tr>
-        <td>4</td>
-        <td>Safe wiring and child safety</td>
-    </tr>
-
-    <tr>
-        <td>5</td>
-        <td>Continuous operation while power is supplied</td>
-    </tr>
-
-    <tr>
-        <td>6</td>
-        <td>Durable acrylic body structure</td>
-    </tr>
-
-    <tr>
-        <td>7</td>
-        <td>Easy to use remote control</td>
-    </tr>
-
-    <tr>
-        <td>8</td>
-        <td>Repairable and easy maintenance</td>
-    </tr>
-
-    <tr>
-        <td>9</td>
-        <td>Eco-friendly and energy-efficient design</td>
-    </tr>
-
-    <tr>
-        <td>10</td>
-        <td>Innovative scissor door mechanism</td>
-    </tr>
-</table>`
-
-Problem definition version 1.1
+## Problem Definition Version 1.1
 
 Design a lightweight, durable, portable, and aesthetically attractive remote-controlled mechanised toy vehicle that is safe, economical, easy for children aged 10–15 years to operate, capable of moving in all directions, and equipped with an innovative scissor door opening mechanism.
 
-<h3>3.4 Identifying Constraints</h3>
+---
 
-`<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:50%;">
-    <tr>
-        <th>Sl no.</th>
-        <th>Constraints</th>
-    </tr>
+# 3.4 Identifying Constraints
 
-    <tr>
-        <td>1</td>
-        <td>Budget below ₹3000</td>
-    </tr>
+| Sl No. | Constraints |
+|---------|-------------|
+| 1 | Budget below ₹3000 |
+| 2 | Target age group 10–15 years |
+| 3 | 5V and 12V DC power supply requirement |
+| 4 | Moderate and safe operating speed |
+| 5 | Maximum weight of 2 kg |
+| 6 | Ability to move on small inclines using high-torque motors |
+| 7 | Proper motor selection to prevent overheating |
+| 8 | Completion time within 6 weeks |
 
-    <tr>
-        <td>2</td>
-        <td>Target age group 10–15 years</td>
-    </tr>
+---
 
-    <tr>
-        <td>3</td>
-        <td>5V and 12V DC power supply requirement</td>
-    </tr>
-
-    <tr>
-        <td>4</td>
-        <td>Moderate and safe operating speed</td>
-    </tr>
-
-    <tr>
-        <td>5</td>
-        <td>Maximum weight of 2 kg</td>
-    </tr>
-
-    <tr>
-        <td>6</td>
-        <td>Ability to move on small inclines using high-torque motors</td>
-    </tr>
-
-    <tr>
-        <td>7</td>
-        <td>Proper motor selection to prevent overheating</td>
-    </tr>
-
-    <tr>
-        <td>8</td>
-        <td>Completion time within 6 weeks</td>
-    </tr>
-</table>`
-
-
-Problem Definition version 1.2
-
-According to your current design, **Version 1.2** can be:
-
-**Problem Definition Version 1.2**
+## Problem Definition Version 1.2
 
 Design a lightweight, durable, portable, and aesthetically attractive remote-controlled mechanised toy vehicle under a budget of ₹3000, with a maximum weight of 2 kg and a remote-control range of about 25–30 meters, capable of moving in all directions, incorporating a scissor door opening mechanism, and capable of being completed within 6 weeks.
 
-3.5 Establishing the Functions
+---
 
-`<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:50%;">
-    <tr>
-        <th>Sl no.</th>
-        <th>Functions</th>
-    </tr>
+# 3.5 Establishing the Functions
 
-    <tr>
-        <td>1</td>
-        <td>Power supply through 5V and 12V DC adapters</td>
-    </tr>
+| Sl No. | Functions |
+|---------|-----------|
+| 1 | Power supply through 5V and 12V DC adapters |
+| 2 | Movement in all directions (forward, backward, left, right) |
+| 3 | Scissor door opening mechanism |
+| 4 | Attractive vehicle design |
+| 5 | High-torque motor drive for small inclines |
 
-    <tr>
-        <td>2</td>
-        <td>Movement in all directions (forward, backward, left, right)</td>
-    </tr>
+---
 
-    <tr>
-        <td>3</td>
-        <td>Scissor door opening mechanism</td>
-    </tr>
-
-    <tr>
-        <td>4</td>
-        <td>Attractive vehicle design</td>
-    </tr>
-
-    <tr>
-        <td>5</td>
-        <td>High-torque motor drive for small inclines</td>
-    </tr>
-</table>`
-Problem Definition version 1.3
+## Problem Definition Version 1.3
 
 Design a lightweight, durable, portable, and aesthetically attractive remote-controlled mechanised toy vehicle under a budget of ₹3000, with a maximum weight of 2 kg, powered by 5V and 12V DC adapters, capable of being controlled remotely up to 25–30 meters, and able to move in all directions on indoor and outdoor surfaces, while being safe, easy for children aged 10–15 years to operate, and incorporating an innovative scissor door opening mechanism.
