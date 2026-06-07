@@ -5,203 +5,196 @@ Radio controlled mechanised toys
 A toy making company in Mumbai needs an attractive remote-controlled toy prototype to expand its business. This project proposes a modular, visually appealing RC toy platform with vibrant design, durable body, and intuitive controls. The prototype integrates rechargeable power, safe electronics, and customizable themes to suit different age groups. It emphasizes affordability, reliability, and ease of mass production, enabling faster market entry, improved customer engagement,and scalable product diversification for competitive growth, supporting brand visibility and long-term innovation potential globally.
         
 3.1 Questions and answers
-<table style="border-collapse:collapse; width:100%; font-family:Arial;">
-<thead style="background-color:#d9d9d9;">
-<tr>
-<th>Sl no.</th>
-<th>Question</th>
-<th>Answer</th>
-<th>Objective</th>
-<th>Function</th>
-<th>Constraint</th>
-</tr>
-</thead>
+<table border="1" cellspacing="0" cellpadding="8" style="border-collapse:collapse; width:100%; text-align:center;">
+    <tr>
+        <th>Sl No.</th>
+        <th>Questions</th>
+        <th>Answers</th>
+        <th>Objective</th>
+        <th>Function</th>
+        <th>Constraint</th>
+    </tr>
 
-<tbody>
+    <tr>
+        <td>1</td>
+        <td>What is the price of the toy?</td>
+        <td>Below ₹3000</td>
+        <td></td>
+        <td></td>
+        <td>✓</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>1</td>
-<td>What should be the price of the toy?</td>
-<td>Below ₹3000</td>
-<td></td>
-<td></td>
-<td>✅</td>
-</tr>
+    <tr>
+        <td>2</td>
+        <td>What is the age group?</td>
+        <td>10–15 years</td>
+        <td></td>
+        <td></td>
+        <td>✓</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>2</td>
-<td>What is the target age group?</td>
-<td>10–15 years</td>
-<td></td>
-<td></td>
-<td>✅</td>
-</tr>
+    <tr>
+        <td>3</td>
+        <td>What is the power source?</td>
+        <td>5V and 12V DC adapters</td>
+        <td></td>
+        <td>✓</td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>3</td>
-<td>What is the power source?</td>
-<td>Rechargeable battery</td>
-<td></td>
-<td>✅</td>
-<td></td>
-</tr>
+    <tr>
+        <td>4</td>
+        <td>Is it easy to handle?</td>
+        <td>Yes, it is portable and lightweight</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>4</td>
-<td>Should it be easy to handle?</td>
-<td>Yes, portable and lightweight</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>5</td>
+        <td>What is the primary function?</td>
+        <td>Movement in all directions</td>
+        <td></td>
+        <td>✓</td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>5</td>
-<td>What is the primary function?</td>
-<td>Movement in all directions</td>
-<td></td>
-<td>✅</td>
-<td></td>
-</tr>
+    <tr>
+        <td>6</td>
+        <td>What is the secondary function?</td>
+        <td>Scissor door opening and attractive design</td>
+        <td></td>
+        <td>✓</td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>6</td>
-<td>What is the secondary function?</td>
-<td>Lighting and attractive design</td>
-<td></td>
-<td>✅</td>
-<td></td>
-</tr>
+    <tr>
+        <td>7</td>
+        <td>What is the remote range?</td>
+        <td>Around 25–30 meters</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>7</td>
-<td>What should be the remote range?</td>
-<td>Around 25–30 meters</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>8</td>
+        <td>Can it run on rough surfaces?</td>
+        <td>Yes, suitable for indoor and outdoor use</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>8</td>
-<td>Can it run on rough surfaces?</td>
-<td>Yes, suitable for outdoor terrain</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>9</td>
+        <td>What is the maximum speed?</td>
+        <td>Moderate and safe speed</td>
+        <td></td>
+        <td></td>
+        <td>✓</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>9</td>
-<td>What should be the maximum speed?</td>
-<td>Moderate and safe speed</td>
-<td></td>
-<td></td>
-<td>✅</td>
-</tr>
+    <tr>
+        <td>10</td>
+        <td>What is the weight of the toy?</td>
+        <td>Maximum 2 kg</td>
+        <td></td>
+        <td></td>
+        <td>✓</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>10</td>
-<td>What should be the maximum weight?</td>
-<td>Maximum 2 kg</td>
-<td></td>
-<td></td>
-<td>✅</td>
-</tr>
+    <tr>
+        <td>11</td>
+        <td>Is the wiring safe?</td>
+        <td>Yes, all wiring is covered inside</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>11</td>
-<td>Should the wiring be safe?</td>
-<td>Yes, all wiring covered inside</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>12</td>
+        <td>How long does it run?</td>
+        <td>Continuous operation while power is supplied</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>12</td>
-<td>How long should it run?</td>
-<td>20–30 minutes</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>13</td>
+        <td>Is it durable?</td>
+        <td>Yes, strong Acrylic body</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>13</td>
-<td>Should it be durable?</td>
-<td>Yes, strong plastic body</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>14</td>
+        <td>Is it user friendly?</td>
+        <td>Yes, simple remote control</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>14</td>
-<td>Should it be user friendly?</td>
-<td>Yes, simple remote control</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>15</td>
+        <td>Can it move on small inclines?</td>
+        <td>Yes, with high-torque DC motors</td>
+        <td></td>
+        <td>✓</td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>15</td>
-<td>Can it climb small slopes?</td>
-<td>Yes, with high torque motors</td>
-<td></td>
-<td>✅</td>
-<td></td>
-</tr>
+    <tr>
+        <td>16</td>
+        <td>Is it repairable?</td>
+        <td>Yes, parts can be replaced easily</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>16</td>
-<td>Should it be repairable?</td>
-<td>Yes, parts can be replaced easily</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>17</td>
+        <td>Does it overheat?</td>
+        <td>No, proper motor selection prevents overheating</td>
+        <td></td>
+        <td></td>
+        <td>✓</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>17</td>
-<td>Should overheating be avoided?</td>
-<td>Yes, proper motor selection required</td>
-<td></td>
-<td></td>
-<td>✅</td>
-</tr>
+    <tr>
+        <td>18</td>
+        <td>Is it eco-friendly?</td>
+        <td>Yes, uses energy-efficient electronic components</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td>18</td>
-<td>Should it be eco-friendly?</td>
-<td>Yes, uses rechargeable battery</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
+    <tr>
+        <td>19</td>
+        <td>What is the completion time?</td>
+        <td>Within 6 weeks</td>
+        <td></td>
+        <td></td>
+        <td>✓</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td>19</td>
-<td>What is the project completion time?</td>
-<td>Within 6 weeks</td>
-<td></td>
-<td></td>
-<td>✅</td>
-</tr>
-
-<tr style="background-color:#f2f2f2;">
-<td>20</td>
-<td>Should the toy be innovative?</td>
-<td>Yes, includes lights and improved design</td>
-<td>✅</td>
-<td></td>
-<td></td>
-</tr>
-
-</tbody>
+    <tr>
+        <td>20</td>
+        <td>Is it innovative?</td>
+        <td>Yes, includes scissor doors and improved design</td>
+        <td>✓</td>
+        <td></td>
+        <td></td>
+    </tr>
 </table>
-
 
 3.2 Basic Survey and Requirements
 
