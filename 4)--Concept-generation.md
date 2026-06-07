@@ -28,8 +28,7 @@
 
 ## 4.2 Function Tree
 
-![Uploading ChatGPT Image Jun 7, 2026, 10_52_25 ![alt](url)PM.png…]()
-
+<img width="1536" height="1024" alt="ChatGPT Image Jun 7, 2026, 10_52_25 PM" src="https://github.com/user-attachments/assets/b8a4588c-7d7f-4c2b-8fd4-45208968dc08" />
 ---
 
 ## 4.3 Morphological Chart
