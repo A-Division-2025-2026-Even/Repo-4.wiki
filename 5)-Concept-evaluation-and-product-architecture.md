@@ -47,7 +47,7 @@
 # PRODUCT ARCHITECTURE
 
 ## FUNCTION CLUSTERING
-![alt](url)
+
 # SUBSYSTEM LIST
 
 ## Activity 2.2 : Subsystem List
