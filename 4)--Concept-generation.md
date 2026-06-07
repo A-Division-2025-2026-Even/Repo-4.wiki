@@ -49,14 +49,17 @@
 
 ## 4.4 Generated Concepts
 
+## Concept Design
+
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |------------|-------------|-----------|-----------|-----------|-----------|
-| 1 | Wireless communication | RF communication | Bluetooth | Wi-Fi | Infrared communication |
-| 2 | Motion generation | DC motor | Servo motor | Brushless motor | Stepper motor |
-| 3 | Energy storage | Lithium ion battery | Lithium polymer battery | Li-ion battery | AA rechargeable cells |
-| 4 | Direction control | Differential drive | Steering linkage | Four-Wheel Steering | — |
-| 5 | Supporting structure | Plastic chassis | Aluminium frame | 3D Printed body | Metal chassis frame |
-| 6 | User interface | Joystick remote | Smartphone app | Gamepad controller | Push-button remote |
+| 1 | Wireless Communication | RF Communication | Bluetooth | Wi-Fi | Bluetooth |
+| 2 | Motion Generation | DC Motor | DC Motor | Brushless Motor | Servo Motor |
+| 3 | Energy Storage | Lithium-ion Battery | Lithium-polymer Battery | Li-ion Battery | AA Rechargeable Cells |
+| 4 | Direction Control | Differential Wheel Drive | Steering Linkage | Four-Wheel Steering | Differential Wheel Drive |
+| 5 | Supporting Structure | Plastic Chassis | Aluminium Frame | 3D Printed Body | Acrylic Frame |
+| 6 | User Interface | Joystick Remote | Smartphone App | Gamepad Controller | Push-button Remote |
+| 7 | Scissor Door | Four-bar Linkage | Servo-operated Scissor Door | Gear-driven Lifting Mechanism | Hinge Linkage |
 
 ---
 
