@@ -28,7 +28,7 @@
 
 ## 4.2 Function Tree
 
-<img width="1069" height="706" alt="WhatsApp Image 2026-06-07 at 10 09 01 PM" src="https://github.com/user-attachments/assets/3f0dccd4-aa6e-4d13-8893-ba5ca274f6e4" />
+![Uploading ChatGPT Image Jun 7, 2026, 10_52_25 ![alt](url)PM.png…]()
 
 ---
 
