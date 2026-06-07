@@ -164,6 +164,7 @@ According to your current design, **Version 1.2** can be:
 
 Design a lightweight, durable, portable, and aesthetically attractive remote-controlled mechanised toy vehicle under a budget of ₹3000, with a maximum weight of 2 kg and a remote-control range of about 25–30 meters, capable of moving in all directions, incorporating a scissor door opening mechanism, and capable of being completed within 6 weeks.
 
+3.5 Establishing the Functions
 
 `<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:50%;">
     <tr>
