@@ -54,14 +54,17 @@
 
 ## Activity 2.2 : Subsystem List
 
+## Activity 2.2 : Subsystem List
+
 | SL. No. | Subsystem |
-|---------|-----------|
+|----------|-----------|
 | 1 | Wire Communication Unit |
 | 2 | Motion Generation Unit |
 | 3 | Energy Storage Unit |
 | 4 | User Interface Unit |
 | 5 | Direction Control Unit |
 | 6 | Structure Support Unit |
+| 7 | Scissor Door Unit |
 
 # INTERACTION BETWEEN SUBSYSTEMS
 
@@ -122,3 +125,11 @@
 | **Spatial** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Data** | | | | | |
 | **Material** | ✓ | ✓ | ✓ | | ✓ |
+
+## Scissor Door Unit – Interaction Details
+
+| | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit |
+|---|---|---|---|---|---|---|
+| **Spatial** | ✓ | | ✓ | ✓ | | ✓ |
+| **Data** | ✓ | | ✓ | ✓ | | |
+| **Material** | | | ✓ | | | ✓ |
