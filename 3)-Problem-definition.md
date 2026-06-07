@@ -196,6 +196,7 @@ A toy making company in Mumbai needs an attractive remote-controlled toy prototy
     </tr>
 </table>
 
+
 3.2 Basic Survey and Requirements
 
      From the survey, the RC toy should be safe, lightweight, affordable, durable and easy to control using a remote system.
