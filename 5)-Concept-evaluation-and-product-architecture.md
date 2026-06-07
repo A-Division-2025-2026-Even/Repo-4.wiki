@@ -47,7 +47,7 @@
 # PRODUCT ARCHITECTURE
 
 ## FUNCTION CLUSTERING
-
+<img width="1536" height="1024" alt="ChatGPT Image Jun 7, 2026, 10_52_13 PM" src="https://github.com/user-attachments/assets/db0ffc7e-a44c-499e-8252-d9943f273ea1" />
 # SUBSYSTEM LIST
 
 ## Activity 2.2 : Subsystem List
