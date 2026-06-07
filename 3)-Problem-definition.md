@@ -1,4 +1,4 @@
-`_**[text](url)**_`__**_**```_**![alt](url)**_```**_**__Need statement:
+`Need statement:
 
 Radio controlled mechanised toys
 
