@@ -165,41 +165,37 @@ According to your current design, **Version 1.2** can be:
 Design a lightweight, durable, portable, and aesthetically attractive remote-controlled mechanised toy vehicle under a budget of ₹3000, with a maximum weight of 2 kg and a remote-control range of about 25–30 meters, capable of moving in all directions, incorporating a scissor door opening mechanism, and capable of being completed within 6 weeks.
 
 
-<h3>3.5 Establishing the Functions</h3>
+`<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:50%;">
+    <tr>
+        <th>Sl no.</th>
+        <th>Functions</th>
+    </tr>
 
-<table border="1">
-<tr>
-<th>Sl no.</th>
-<th>Functions</th>
-</tr>
+    <tr>
+        <td>1</td>
+        <td>Power supply through 5V and 12V DC adapters</td>
+    </tr>
 
-<tr>
-<td>1</td>
-<td>Uses rechargeable battery</td>
-</tr>
+    <tr>
+        <td>2</td>
+        <td>Movement in all directions (forward, backward, left, right)</td>
+    </tr>
 
-<tr>
-<td>2</td>
-<td>Receives remote commands</td>
-</tr>
+    <tr>
+        <td>3</td>
+        <td>Scissor door opening mechanism</td>
+    </tr>
 
-<tr>
-<td>3</td>
-<td>Moves in all directions</td>
-</tr>
+    <tr>
+        <td>4</td>
+        <td>Attractive vehicle design</td>
+    </tr>
 
-<tr>
-<td>4</td>
-<td>Runs on different surfaces</td>
-</tr>
-
-<tr>
-<td>5</td>
-<td>Provides lighting effects</td>
-</tr>
-
-</table>
-
+    <tr>
+        <td>5</td>
+        <td>High-torque motor drive for small inclines</td>
+    </tr>
+</table>`
 Problem Definition version 1.3
 
 Design a lightweight, durable, portable, and aesthetically attractive remote-controlled mechanised toy vehicle under a budget of ₹3000, with a maximum weight of 2 kg, powered by 5V and 12V DC adapters, capable of being controlled remotely up to 25–30 meters, and able to move in all directions on indoor and outdoor surfaces, while being safe, easy for children aged 10–15 years to operate, and incorporating an innovative scissor door opening mechanism.
