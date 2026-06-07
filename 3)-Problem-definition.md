@@ -1,4 +1,4 @@
-Need statement:
+__**_**```_**![alt](url)**_```**_**__Need statement:
 
 Radio controlled mechanised toys
 
@@ -199,7 +199,8 @@ A toy making company in Mumbai needs an attractive remote-controlled toy prototy
 
 3.2 Basic Survey and Requirements
 
-     From the survey, the RC toy should be safe, lightweight, affordable, durable and easy to control using a remote system.
+From the survey, the RC toy vehicle should be safe, portable, lightweight, affordable, durable, easy to control using a remote system, capable of moving in all directions, and equipped with a scissor door opening mechanism for improved functionality and attractive appearance.**
+
 
 3.3 Identifying client's objectives
 
