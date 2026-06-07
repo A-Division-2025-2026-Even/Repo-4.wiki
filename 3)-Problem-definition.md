@@ -204,59 +204,62 @@ From the survey, the RC toy vehicle should be safe, portable, lightweight, affor
 
 3.3 Identifying client's objectives
 
-<table style="border-collapse:collapse; width:60%; font-family:Arial; font-size:14px;">
-<thead>
-<tr style="background-color:#cfcfcf;">
-<th style="border:1px solid black; padding:8px;">Sl no.</th>
-<th style="border:1px solid black; padding:8px;">Objectives</th>
-</tr>
-</thead>
+<table border="1" cellspacing="0" cellpadding="8" style="border-collapse:collapse; width:50%; text-align:left;">
+    <tr>
+        <th>Sl no.</th>
+        <th>Objectives</th>
+    </tr>
 
-<tbody>
+    <tr>
+        <td>1</td>
+        <td>Portable and lightweight design</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">1</td>
-<td style="border:1px solid black; padding:8px;">Lightweight toy</td>
-</tr>
+    <tr>
+        <td>2</td>
+        <td>Economical (cost below ₹3000)</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">2</td>
-<td style="border:1px solid black; padding:8px;">Economical</td>
-</tr>
+    <tr>
+        <td>3</td>
+        <td>Suitable for indoor and outdoor use</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">3</td>
-<td style="border:1px solid black; padding:8px;">Attractive design</td>
-</tr>
+    <tr>
+        <td>4</td>
+        <td>Safe wiring and child safety</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">4</td>
-<td style="border:1px solid black; padding:8px;">Durable structure</td>
-</tr>
+    <tr>
+        <td>5</td>
+        <td>Durable acrylic body structure</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">5</td>
-<td style="border:1px solid black; padding:8px;">Portable</td>
-</tr>
+    <tr>
+        <td>6</td>
+        <td>Easy to control using remote</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">6</td>
-<td style="border:1px solid black; padding:8px;">Easy to control</td>
-</tr>
+    <tr>
+        <td>7</td>
+        <td>Remote range of 25–30 meters</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">7</td>
-<td style="border:1px solid black; padding:8px;">Safe for children</td>
-</tr>
+    <tr>
+        <td>8</td>
+        <td>Continuous operation with power supply</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">8</td>
-<td style="border:1px solid black; padding:8px;">Rechargeable battery powered</td>
-</tr>
+    <tr>
+        <td>9</td>
+        <td>Eco-friendly and energy-efficient design</td>
+    </tr>
 
-</tbody>
+    <tr>
+        <td>10</td>
+        <td>Innovative scissor door mechanism</td>
+    </tr>
 </table>
-
 
 Problem definition version 1.1
 
