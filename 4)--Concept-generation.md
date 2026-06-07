@@ -1,17 +1,19 @@
 # 4.1 Establishing Functions
 
-| Team 5 | Functions from User Perspective | Functions from Designer Perspective |
+## 4.1 Establishing Functions
+
+| TEAM 5 | Functions from User Perspective | Functions from Designer Perspective |
 |---------|--------------------------------|-------------------------------------|
 | 1 | The toy should move forward smoothly. | Wireless signal transmitting system |
 | 2 | The toy should have long battery life. | Signal receiving system |
 | 3 | The toy should be user friendly. | Command processing system |
 | 4 | The toy should respond instantly to control inputs. | Energy conversion system |
 | 5 | The toy should operate properly from a distance. | DC motor based motion system |
-| 6 | The toy should look attractive. | The system must store and supply electrical energy |
-| 7 | The toy should open and close doors. | Chassis structure to support components |
-| 8 | The toy should climb small slopes. | Rechargeable battery power system |
-| 9 | The toy should handle uneven or rough surfaces. | Generation of controlled movement |
-| 10 | The toy should release smoke for effect. | Energy recharging system |
+| 6 | The toy should climb small slopes. | Chassis structure to support components |
+| 7 | The toy should open and close doors. | The system must store and supply electrical energy |
+| 8 | The toy should handle uneven or rough surfaces. | The system must absorb impact forces |
+| 9 |  | Generation of controlled movement |
+| 10 |  | Energy recharging system |
 | 11 |  | The system must allow maintenance access |
 | 12 |  | Smoke generation mechanism |
 | 13 |  | Heat management to avoid overheating |
@@ -19,6 +21,8 @@
 | 15 |  | Control of direction |
 | 16 |  | Assurance of user safety |
 | 17 |  | Electrical wiring and safety system |
+| 18 |  |  |
+| 19 |  |  |
 
 ---
 
