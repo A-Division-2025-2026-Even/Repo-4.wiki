@@ -108,43 +108,53 @@ Design a lightweight, durable, portable, and aesthetically attractive remote-con
 
 <h3>3.4 Identifying Constraints</h3>
 
-<table style="border-collapse:collapse; width:60%; font-family:Arial; font-size:14px;">
-<thead>
-<tr style="background-color:#cfcfcf;">
-<th style="border:1px solid black; padding:8px;">Sl no.</th>
-<th style="border:1px solid black; padding:8px;">Constraints</th>
-</tr>
-</thead>
+`<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:50%;">
+    <tr>
+        <th>Sl no.</th>
+        <th>Constraints</th>
+    </tr>
 
-<tbody>
+    <tr>
+        <td>1</td>
+        <td>Budget below ₹3000</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">1</td>
-<td style="border:1px solid black; padding:8px;">Budget below ₹3000</td>
-</tr>
+    <tr>
+        <td>2</td>
+        <td>Target age group 10–15 years</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">2</td>
-<td style="border:1px solid black; padding:8px;">Maximum weight of 2 kg</td>
-</tr>
+    <tr>
+        <td>3</td>
+        <td>5V and 12V DC power supply requirement</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">3</td>
-<td style="border:1px solid black; padding:8px;">Limited speed for safety</td>
-</tr>
+    <tr>
+        <td>4</td>
+        <td>Moderate and safe operating speed</td>
+    </tr>
 
-<tr style="background-color:#f2f2f2;">
-<td style="border:1px solid black; padding:8px;">4</td>
-<td style="border:1px solid black; padding:8px;">Completion time within 6 weeks</td>
-</tr>
+    <tr>
+        <td>5</td>
+        <td>Maximum weight of 2 kg</td>
+    </tr>
 
-<tr style="background-color:white;">
-<td style="border:1px solid black; padding:8px;">5</td>
-<td style="border:1px solid black; padding:8px;">Remote control range around 25–30 meters</td>
-</tr>
+    <tr>
+        <td>6</td>
+        <td>Ability to move on small inclines using high-torque motors</td>
+    </tr>
 
-</tbody>
-</table>
+    <tr>
+        <td>7</td>
+        <td>Proper motor selection to prevent overheating</td>
+    </tr>
+
+    <tr>
+        <td>8</td>
+        <td>Completion time within 6 weeks</td>
+    </tr>
+</table>`
+
 
 Problem Definition version 1.2
 
