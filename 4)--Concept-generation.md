@@ -34,15 +34,17 @@
 
 ## 4.3 Morphological Chart
 
-| Serial No | Subfunction | Means 1 | Means 2 | Means 3 | Means 4 |
-|------------|------------|---------|---------|---------|---------|
-| 1 | Wireless communication | RF communication | Bluetooth communication | Wi-Fi communication | Infrared communication |
-| 2 | Motion generation | DC motor | Servo motor | Stepper motor | Brushless motor |
-| 3 | Energy storage | Lithium-ion battery | Lithium-polymer battery | Nickel-metal hydride battery | AA rechargeable cells |
-| 4 | User interface | Joystick remote | Push-button controller | Smartphone app | Gamepad controller |
-| 5 | Direction control | Differential wheel drive | Steering linkage mechanism | Tracked wheel system | Four-wheel steering |
-| 6 | Supporting structure | Plastic chassis | Acrylic frame | Aluminium frame | 3D-printed body |
+## Activity - 3 : Morphological Chart
 
+| Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
+|------------|-------------|---------|---------|---------|---------|
+| 1 | Wireless Communication | RF Communication | Bluetooth Communication | Wi-Fi Communication | Infrared Communication |
+| 2 | Motion Generation | DC Motor | Servo Motor | Stepper Motor | Brushless Motor |
+| 3 | Energy Storage | Lithium-ion Battery | Lithium-polymer Battery | Nickel-metal Hydride Battery | AA Rechargeable Cells |
+| 4 | User Interface | Joystick Remote | Push-button Controller | Smartphone App | Gamepad Controller |
+| 5 | Direction Control | Differential Wheel Drive | Steering Linkage Mechanism | Tracked Wheel System | Four-wheel Steering |
+| 6 | Supporting Structure | Plastic Chassis | Acrylic Frame | Aluminium Frame | 3D-printed Body |
+| 7 | Scissor Door | Four-bar Linkage | Servo-actuated Scissor Door | Hinge and Linkage Mechanism | — |
 ---
 
 ## 4.4 Generated Concepts
