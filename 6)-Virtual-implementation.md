@@ -1,5 +1,4 @@
 # 6.1 2D Sketches of all parts
-<img width="827" height="407" alt="image" src="https://github.com/user-attachments/assets/2eeaf9c4-c960-42b2-8cf8-b34636e79c2e" />
 
 <img width="447" height="579" alt="image" src="https://github.com/user-attachments/assets/847ea327-bb99-4da4-8c8c-4519d3402d24" />
 
