@@ -14,10 +14,6 @@ Door Opening Mechanism
 
 The door opening feature of the mechanised toy is achieved using a servo motor mechanism. A servo motor is capable of rotating to a specific angle when a signal is received from the controller. The servo motor is connected to the car door using a small linkage or hinge mechanism. When the remote signal activates the servo, the motor rotates and pushes the door outward, causing it to open. When the signal stops or reverses, the servo rotates back, closing the door. This mechanism adds a realistic mechanical feature to the toy vehicle. Source: https://en.wikipedia.org/wiki/Servomotor
 
-Smoke Generation System
-
-The smoke effect is used to simulate the exhaust of a real vehicle. This is achieved using a mini smoke generator module, which typically consists of a heating coil and a small amount of smoke fluid or glycerin solution. When the car moves and power is supplied to the module, the heating element vaporizes the fluid, producing smoke that exits through the exhaust outlet at the back of the car. This feature enhances the visual realism and makes the toy more engaging. Source: https://en.wikipedia.org/wiki/Smoke_machine
-
 # The Basic Components of the Radio Controlled Mechanised Toy Car
 
 | Sl.No | Components | Description | Source |
