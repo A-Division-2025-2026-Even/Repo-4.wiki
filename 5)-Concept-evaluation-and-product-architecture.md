@@ -70,56 +70,56 @@
 
 ## Wire Communication Unit
 
-| Interaction Type | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
-|---|---|---|---|---|---|---|
+| Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
+|-------------------------|------------------------|---------------------|---------------------|------------------------|------------------------|-------------------|
 | Spatial |  |  |  |  | ✓ | ✓ |
 | Data | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Material |  |  |  |  |  |  |
 
 ## Motion Generation Unit
 
-| Interaction Type | Wire Communication Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
-|---|---|---|---|---|---|---|
-| Spatial |  | ✓ | ✓ | ✓ | ✓ |  |
+| Motion Generation Unit | Wire Communication Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
+|------------------------|-------------------------|---------------------|---------------------|------------------------|------------------------|-------------------|
+| Spatial | ✓ | ✓ | ✓ | ✓ |  |  |
 | Data | ✓ |  | ✓ | ✓ |  |  |
-| Material |  | ✓ |  |  | ✓ |  |
+| Material | ✓ |  |  | ✓ |  |  |
 
 ## Energy Storage Unit
 
-| Interaction Type | Wire Communication Unit | Motion Generation Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
-|---|---|---|---|---|---|---|
-| Spatial |  | ✓ |  |  | ✓ | ✓ |
+| Energy Storage Unit | Wire Communication Unit | Motion Generation Unit | User Interface Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
+|---------------------|-------------------------|------------------------|---------------------|------------------------|------------------------|-------------------|
+| Spatial | ✓ |  |  | ✓ | ✓ |  |
 | Data | ✓ |  | ✓ | ✓ |  | ✓ |
 | Material | ✓ | ✓ |  |  |  | ✓ |
 
 ## User Interface Unit
 
-| Interaction Type | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
-|---|---|---|---|---|---|---|
-| Spatial |  |  |  | ✓ |  | ✓ |
+| User Interface Unit | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | Direction Control Unit | Structure Support Unit | Scissor Door Unit |
+|---------------------|-------------------------|------------------------|---------------------|------------------------|------------------------|-------------------|
+| Spatial |  |  | ✓ |  | ✓ |  |
 | Data | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Material |  |  |  |  |  |  |
 
 ## Direction Control Unit
 
-| Interaction Type | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Structure Support Unit | Scissor Door Unit |
-|---|---|---|---|---|---|---|
+| Direction Control Unit | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Structure Support Unit | Scissor Door Unit |
+|------------------------|-------------------------|------------------------|---------------------|---------------------|------------------------|-------------------|
 | Spatial |  | ✓ |  | ✓ | ✓ |  |
 | Data | ✓ | ✓ | ✓ | ✓ |  |  |
 | Material |  |  |  |  | ✓ |  |
 
 ## Structure Support Unit
 
-| Interaction Type | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Scissor Door Unit |
-|---|---|---|---|---|---|---|
+| Structure Support Unit | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Scissor Door Unit |
+|------------------------|-------------------------|------------------------|---------------------|---------------------|------------------------|-------------------|
 | Spatial | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Data |  |  |  |  |  |  |
 | Material | ✓ | ✓ | ✓ |  | ✓ | ✓ |
 
 ## Scissor Door Unit
 
-| Interaction Type | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit |
-|---|---|---|---|---|---|---|
+| Scissor Door Unit | Wire Communication Unit | Motion Generation Unit | Energy Storage Unit | User Interface Unit | Direction Control Unit | Structure Support Unit |
+|-------------------|-------------------------|------------------------|---------------------|---------------------|------------------------|------------------------|
 | Spatial | ✓ |  | ✓ | ✓ |  | ✓ |
 | Data | ✓ |  | ✓ | ✓ |  |  |
-| Material |  |  | ✓ |  |  | ✓ |
+| Material |  | ✓ |  |  | ✓ |  |
