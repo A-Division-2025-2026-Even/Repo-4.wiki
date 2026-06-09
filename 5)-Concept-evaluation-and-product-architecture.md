@@ -52,10 +52,6 @@
 
 # SUBSYSTEM LIST
 
-## Activity 2.2 : Subsystem List
-
-## Activity 2.2 : Subsystem List
-
 | SL. No. | Subsystem |
 |----------|-----------|
 | 1 | Wire Communication Unit |
