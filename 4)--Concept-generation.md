@@ -28,7 +28,7 @@
 
 ## 4.2 Function Tree
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7e06da87-8651-4536-a1bc-2b9cecce4602" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/49de77ef-2256-44cb-a81f-d83444a9aca2" />
 
 ---
 
