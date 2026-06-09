@@ -61,7 +61,7 @@
 | 6 | User Interface | Joystick Remote | Smartphone App | Gamepad Controller | Push-button Remote |
 | 7 | Scissor Door | Four-bar Linkage | Servo-operated Scissor Door | Gear-driven Lifting Mechanism | Hinge Linkage |
 
----
+----
 
 ## 4.5 Diagrammatic Representation of All Four Concepts
 
