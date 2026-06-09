@@ -11,17 +11,13 @@
 
 ## 6.2 3 D modeling onshape
 
-<img width="1209" height="767" alt="image" src="https://github.com/user-attachments/assets/4b1b815b-3e68-4c8c-9502-f3c248f54d4d" />
-<img width="1209" height="767" alt="image" src="https://github.com/user-attachments/assets/4b1b815b-3e68-4c8c-9502-f3c248f54d4d" />
+<img width="1209" height="750" alt="image" src="https://github.com/user-attachments/assets/4b1b815b-3e68-4c8c-9502-f3c248f54d4d" />
 
-<img width="1374" height="795" alt="image" src="https://github.com/user-attachments/assets/9cba5c5b-2736-4d60-bb47-99d52cb7cb73" />
-<img width="1374" height="795" alt="image" src="https://github.com/user-attachments/assets/9cba5c5b-2736-4d60-bb47-99d52cb7cb73" />
+<img width="1374" height="785" alt="image" src="https://github.com/user-attachments/assets/9cba5c5b-2736-4d60-bb47-99d52cb7cb73" />
 
-<img width="1210" height="754" alt="image" src="https://github.com/user-attachments/assets/c0222db7-7fb0-43e9-b098-31a2fd3a2a85" />
-<img width="1210" height="754" alt="image" src="https://github.com/user-attachments/assets/c0222db7-7fb0-43e9-b098-31a2fd3a2a85" />
+<img width="1210" height="744" alt="image" src="https://github.com/user-attachments/assets/c0222db7-7fb0-43e9-b098-31a2fd3a2a85" />
 
-<img width="1293" height="809" alt="image" src="https://github.com/user-attachments/assets/1c2edfb4-3fc4-42cb-be0e-d6fc461aefe0" />
-<img width="1293" height="809" alt="image" src="https://github.com/user-attachments/assets/1c2edfb4-3fc4-42cb-be0e-d6fc461aefe0" />
+<img width="1293" height="799" alt="image" src="https://github.com/user-attachments/assets/1c2edfb4-3fc4-42cb-be0e-d6fc461aefe0" />
 
 ## circuit diagram
 <img width="921" height="419" alt="WhatsApp Image 2026-06-09 at 8 14 49 PM" src="https://github.com/user-attachments/assets/836614ee-be10-4e5d-8bc9-5829dd3e4183" />
