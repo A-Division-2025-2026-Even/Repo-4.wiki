@@ -15,5 +15,5 @@
 
 ### ### circuit diagram
 <img width="921" height="419" alt="WhatsApp Image 2026-06-09 at 8 14 49 PM" src="https://github.com/user-attachments/assets/836614ee-be10-4e5d-8bc9-5829dd3e4183" />
-<img width="921" height="419" alt="WhatsApp Image 2026-06-09 at 8 14 49 PM" src="https://github.com/user-attachments/assets/836614ee-be10-4e5d-8bc9-5829dd3e4183" />
+
 
