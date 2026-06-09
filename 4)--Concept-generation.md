@@ -34,8 +34,6 @@
 
 ## 4.3 Morphological Chart
 
-## Activity - 3 : Morphological Chart
-
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |------------|-------------|---------|---------|---------|---------|
 | 1 | Wireless Communication | RF Communication | Bluetooth Communication | Wi-Fi Communication | Infrared Communication |
@@ -44,8 +42,7 @@
 | 4 | User Interface | Joystick Remote | Push-button Controller | Smartphone App | Gamepad Controller |
 | 5 | Direction Control | Differential Wheel Drive | Steering Linkage Mechanism | Tracked Wheel System | Four-wheel Steering |
 | 6 | Supporting Structure | Plastic Chassis | Acrylic Frame | Aluminium Frame | 3D-printed Body |
-| 7 | Scissor Door | Four-bar Linkage | Servo-actuated Scissor Door | Hinge and Linkage Mechanism | — |
----
+| 7 | Scissor Door | Four-bar Linkage | Servo-actuated Scissor Door | Hinge and Linkage Mechanism | Gear-driven Lifting Mechanism |
 
 ## 4.4 Generated Concepts
 
