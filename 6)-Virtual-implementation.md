@@ -11,4 +11,5 @@
 
 
 ## 6.2 Flowchart 
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/36a0e3a7-ca75-497d-95c3-4045dd5f940b" />
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/858eb524-e66c-4e2e-a1a8-d8d6e3df2599" />
+
