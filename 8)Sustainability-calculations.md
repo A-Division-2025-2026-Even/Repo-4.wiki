@@ -53,3 +53,4 @@ The RC car body primarily utilizes acrylic sheets due to their lightweight natur
 
 Embodied Energy Reduction Using Alternate Materials
 
+Based on the embodied energy assessment of the RC car model, the use of alternate sustainable materials can reduce the overall embodied energy by approximately 51.3%. This reduction is achieved through the replacement of conventional acrylic components with recycled plastic alternatives and the use of more sustainable fastening materials, resulting in a lower environmental footprint for the prototype.
