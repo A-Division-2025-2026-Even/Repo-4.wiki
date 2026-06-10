@@ -6,7 +6,8 @@
 
 <img width="855" height="500" alt="image" src="https://github.com/user-attachments/assets/05f88729-0e78-41fb-a515-b35382070446" />
 
-<img width="446" height="287" alt="image" src="https://github.com/user-attachments/assets/97e6663a-8843-4bd0-ace3-89b17e18ce3c" />
+<img width="446" height="287" alt="image" src="https://github.com/user-attachments/assets/b6e0c969-33dd-4850-9788-7bbae3b43552" />
+
 
 ## 6.2 3 D modeling onshape
 
