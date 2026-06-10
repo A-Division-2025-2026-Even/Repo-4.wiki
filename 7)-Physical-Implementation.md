@@ -1,4 +1,4 @@
-## Sptrints
+## Sprints
 # sprint 1
 <img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/1f2788fa-0d95-4e46-abd2-1a7a1fe00734" />
 ## sprint 2
