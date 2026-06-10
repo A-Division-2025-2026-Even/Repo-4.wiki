@@ -42,6 +42,7 @@
 
 # SELECTED DESIGN
 
+<img width="1600" height="1179" alt="image" src="https://github.com/user-attachments/assets/688e5149-434d-4bca-a276-3251e99cfb4f" />
 
 
 # PRODUCT ARCHITECTURE
