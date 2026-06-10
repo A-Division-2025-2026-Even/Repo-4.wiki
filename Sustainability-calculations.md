@@ -2,13 +2,13 @@
 
 | Consumables | Quantity | Length (m) | Width (m) | Thickness / Dia (m) | Weight (kg) | Volume (m³) | Unit Embodied Energy (MJ/m³) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material |
 |------------|----------|------------|-----------|----------------------|-------------|-------------|------------------------------|----------------------------|------------------------------------------|-------------------|
-| Acrylic Sheet | 1 | 0.200 | 0.120 | 0.004 | 0.113 | 0.00009600 | 117 | 0.011232 | 36% | Recycled Plastic |
-| Acrylic Sheet | 2 | 0.090 | 0.040 | 0.003 | 0.025 | 0.00002160 | 117 | 0.002527 | 36% | Recycled Plastic |
-| Acrylic Sheet | 1 | 0.030 | 0.008 | 0.003 | 0.001 | 0.00000072 | 117 | 0.000084 | 36% | Recycled Plastic |
-| Acrylic Sheet | 1 | 0.050 | 0.008 | 0.003 | 0.001 | 0.00000120 | 117 | 0.000140 | 36% | Recycled Plastic |
-| Acrylic Sheet | 2 | 0.030 | 0.003 | 0.003 | 0.001 | 0.00000054 | 117 | 0.000063 | 36% | Recycled Plastic |
-| Acrylic Sheet | 1 | 0.360 | 0.015 | 0.002 | 0.013 | 0.00001080 | 117 | 0.001264 | 36% | Recycled Plastic |
-| Acrylic Sheet | 2 | 0.270 | 0.025 | 0.002 | 0.032 | 0.00002700 | 117 | 0.003159 | 36% | Recycled Plastic |
+| Acrylic Sheet (Chassis) | 1 | 0.200 | 0.120 | 0.004 | 0.113 | 0.00009600 | 117 | 0.011232 | 36% | Recycled Plastic |
+| Acrylic Sheet (Door) | 2 | 0.090 | 0.040 | 0.003 | 0.025 | 0.00002160 | 117 | 0.002527 | 36% | Recycled Plastic |
+| Acrylic Sheet (Linkage) | 1 | 0.030 | 0.008 | 0.003 | 0.001 | 0.00000072 | 117 | 0.000084 | 36% | Recycled Plastic |
+| Acrylic Sheet (Linkage) | 1 | 0.050 | 0.008 | 0.003 | 0.001 | 0.00000120 | 117 | 0.000140 | 36% | Recycled Plastic |
+| Acrylic Sheet (Vertical Support) | 2 | 0.030 | 0.003 | 0.003 | 0.001 | 0.00000054 | 117 | 0.000063 | 36% | Recycled Plastic |
+| Acrylic Sheet (Body Shell Upper Side) | 1 | 0.360 | 0.015 | 0.002 | 0.013 | 0.00001080 | 117 | 0.001264 | 36% | Recycled Plastic |
+| Acrylic Sheet (Body Shell Side Part) | 2 | 0.270 | 0.025 | 0.002 | 0.032 | 0.00002700 | 117 | 0.003159 | 36% | Recycled Plastic |
 | Nut & Bolt (4 mm × 10 mm) | 12 | 0.010 | - | 0.004 | 0.001 | 0.00000151 | 240 | 0.000362 | 66.6% | Stainless Steel |
 | Nut & Bolt (3 mm × 20 mm) | 8 | 0.020 | - | 0.003 | 0.001 | 0.00000113 | 240 | 0.000271 | 66.6% | Stainless Steel |
 | Nut & Bolt (2 mm × 15 mm) | 8 | 0.015 | - | 0.002 | 0.000 | 0.00000038 | 240 | 0.000090 | 66.6% | Stainless Steel |
