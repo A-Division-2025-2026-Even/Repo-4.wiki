@@ -23,7 +23,7 @@
 <img width="921" height="419" alt="WhatsApp Image 2026-06-09 at 8 14 49 PM" src="https://github.com/user-attachments/assets/836614ee-be10-4e5d-8bc9-5829dd3e4183" />
 
 ## 6.3 Flowchart 
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/858eb524-e66c-4e2e-a1a8-d8d6e3df2599" />
+
 
 ## 6.4 bill of meterials
 
