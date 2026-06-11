@@ -1,7 +1,7 @@
 7.1 MOTOR SIZING CALCULATIONS
 SCISSOR DOOR MOTOR CALCULATIONS
 
-Mass of one acrylic door = 28.7 g
+
 
 Mass of two doors
 
