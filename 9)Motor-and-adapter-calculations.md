@@ -47,7 +47,7 @@ Available torque of SG90 Servo
 
 = 176 N-mm
 
-Since,
+Therefore,
 
 176 N-mm > 95 N-mm
 
