@@ -1,6 +1,6 @@
 # PUGH CHART
 
-## Task 2 : Write Pugh Chart for the 4 Alternative Designs Shown in Figures
+## Task 2 : 
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|--------|---------|---------|---------|---------|
