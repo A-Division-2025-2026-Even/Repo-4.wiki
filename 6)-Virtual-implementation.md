@@ -1,4 +1,4 @@
-### ### # 6.1 2D Sketches of all parts
+### ### 6.1 2D Sketches of all parts
 
 <img width="447" height="500" alt="image" src="https://github.com/user-attachments/assets/847ea327-bb99-4da4-8c8c-4519d3402d24" />
 
@@ -42,6 +42,6 @@
 | 11       | Jumper Wires (M-F)       | Copper + Plastic    | Standard                               | 15–20       | Purchased                     |
 | 12       | Breadboard               | Plastic             | Medium Size                            | 1           | Purchased                     |
 | 13       | Screws, Nuts, Washers    | Steel               | M3 Set                                 | As Required | Purchased                     |
-| 14       | Screws, Nuts, Washers    | Steel               | M3 Set                                 | As Required | Purchased                     |
+| 14       | Screws, Nuts,Washers    | Steel               | M3 Set                                 | As Required | Purchased                     |
 | 15       | Scissor Door             | Acrylic             | Custom Designed Door Mechanism         | 2           | Laser Cutting / Acrylic Fabrication |
 
