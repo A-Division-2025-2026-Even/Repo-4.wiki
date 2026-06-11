@@ -42,8 +42,7 @@
 
 # SELECTED DESIGN
 
-<img width="1600" height="1179" alt="image" src="https://github.com/user-attachments/assets/688e5149-434d-4bca-a276-3251e99cfb4f" />
-
+<img width="720" height="528" alt="WhatsApp Image 2026-06-11 at 7 04 28 AM" src="https://github.com/user-attachments/assets/8b998dc2-94cf-414f-8e27-4053359444d3" />
 
 # PRODUCT ARCHITECTURE
 
