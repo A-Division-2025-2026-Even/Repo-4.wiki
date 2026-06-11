@@ -72,4 +72,4 @@
 ![Concept 3](https://github.com/user-attachments/assets/9fed718c-6291-4152-b4ed-d2652d09682b)
 
 ### Concept 4
-![Concept 4](https://github.com/user-attachments/assets/135b1d07-b138-458d-92c8-f8c1c58a6ef2)
+<img width="720" height="528" alt="WhatsApp Image 2026-06-11 at 7 04 28 AM" src="https://github.com/user-attachments/assets/57222e13-8bb0-4893-8614-198ed899c248" />
